@@ -15,7 +15,7 @@ class Firkant {
     strokeWeight(2);
     stroke(#00008b);
     rect(xpos, ypos, bred, høj);
-    if (ypos<y2-10) {
+    if (ypos<y2) {
       fill(#00ffff);
       stroke(0);
       stroke(#00ffff);
